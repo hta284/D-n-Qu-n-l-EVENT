@@ -1,0 +1,6 @@
+{
+  "name": "EventHub: Tìm Kiếm & Ước Tính Nhà Cung Ứng",
+  "description": "Ứng dụng chuyên dụng để tìm kiếm, quản lý thông tin nhà cung ứng sự kiện và thực hiện ước tính ngân sách sơ lược dựa trên các yêu cầu cụ thể.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
